@@ -4,36 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>gnjake</title>
-<meta name="description" content="gnjake makes games. First up: Boba Rush, a cozy boba puzzle game.">
-<meta name="theme-color" content="#0b2a33">
+<meta name="description" content="gnjake makes things. Right now, that means games.">
+<meta name="theme-color" content="#050506">
 <meta property="og:title" content="gnjake">
-<meta property="og:description" content="gnjake makes games. First up: Boba Rush.">
-<meta property="og:image" content="https://gnjake.com/bobarush/img/title.png">
+<meta property="og:description" content="gnjake makes things. Right now, that means games.">
+<meta property="og:image" content="https://gnjake.com/assets/share.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap">
-<link rel="icon" href="assets/icon.svg">
-<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;700;800&display=swap">
+<link rel="icon" href="assets/face.svg">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<section class="stage">
-  <h1>gnjake</h1>
+<div class="hero">
   <canvas aria-hidden="true"></canvas>
-  <p>I make games.</p>
-</section>
+  <header class="top">
+    <span class="greeting">Welcome to my website!</span>
+    <nav aria-label="Main">
+    <a href="./" aria-current="page">Home</a>
+    <a href="games.html">Games</a>
+    <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <h1>gnjake</h1>
+</div>
+<script src="assets/face.js"></script>
+<div class="band"></div>
 <main>
-  <div class="awning"></div>
-  <a class="world" href="bobarush/">
-    <span class="words">
-      <span class="title">Boba Rush</span>
-      <span class="line">A cozy puzzle game about serving boba to very cute, very picky animals.</span>
-      <span class="button">Step inside</span>
-    </span>
-    <span class="crowd" aria-hidden="true">
-      <img src="bobarush/img/penguin_idle.png" alt=""><img src="bobarush/img/bear_idle.png" alt=""><img src="bobarush/img/fox_idle.png" alt=""><img src="bobarush/img/bunny_idle.png" alt=""><img src="bobarush/img/frog_idle.png" alt="">
-    </span>
+  <section class="about">
+    <p>You might be wondering<br>what is this website for?</p>
+    <h2>I make things</h2>
+  </section>
+  <a class="feature" href="games.html">
+    <div class="words">
+      <h2>Games</h2>
+      <p>First up is Boba Rush, a puzzle game in development for Android.</p>
+      <span class="go">See my games</span>
+    </div>
+    <div class="picture"><img src="bobarush/img/playing.png" alt="Boba Rush: a fox and a frog waiting at the counter" width="390" height="844"></div>
   </a>
 </main>
 <footer>© 2026 gnjake</footer>
-<script src="assets/home.js"></script>
 </body>
 </html>
