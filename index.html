@@ -4,26 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>gnjake</title>
-<meta name="description" content="Games by gnjake, including Boba Rush, a cozy boba puzzle game.">
+<meta name="description" content="gnjake makes games. First up: Boba Rush, a cozy boba puzzle game.">
+<meta name="theme-color" content="#0b2a33">
+<meta property="og:title" content="gnjake">
+<meta property="og:description" content="gnjake makes games. First up: Boba Rush.">
+<meta property="og:image" content="https://gnjake.com/bobarush/img/title.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap">
 <link rel="icon" href="assets/icon.svg">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
-<div class="awning"></div>
-<header><a class="logo" href="./">gnjake</a></header>
-<main>
-<section class="hero">
-  <div>
-    <h1>Boba Rush</h1>
-    <p>I'm gnjake, and I'm making a cozy puzzle game about serving boba to very cute animals.</p>
-    <p>It's still in development, and it's planned for Android.</p>
-    <a class="button" href="boba-rush/">See the game</a>
-  </div>
-  <img class="shot" src="assets/title.png" width="390" height="844" alt="Boba Rush title screen with a bear, a panda and a penguin in party hats at a boba counter">
+<section class="stage">
+  <h1>gnjake</h1>
+  <canvas aria-hidden="true"></canvas>
+  <p>I make games.</p>
 </section>
+<main>
+  <div class="awning"></div>
+  <a class="world" href="bobarush/">
+    <span class="words">
+      <span class="title">Boba Rush</span>
+      <span class="line">A cozy puzzle game about serving boba to very cute, very picky animals.</span>
+      <span class="button">Step inside</span>
+    </span>
+    <span class="crowd" aria-hidden="true">
+      <img src="bobarush/img/penguin_idle.png" alt=""><img src="bobarush/img/bear_idle.png" alt=""><img src="bobarush/img/fox_idle.png" alt=""><img src="bobarush/img/bunny_idle.png" alt=""><img src="bobarush/img/frog_idle.png" alt="">
+    </span>
+  </a>
 </main>
 <footer>© 2026 gnjake</footer>
+<script src="assets/home.js"></script>
 </body>
 </html>
