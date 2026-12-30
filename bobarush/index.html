@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap">
 <link rel="icon" href="../assets/icon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="shop">
@@ -20,6 +20,7 @@
   <h1>Boba Rush</h1>
   <p class="intro">A cozy puzzle game about serving boba to very cute, very picky animals.</p>
   <p class="status">In development for Android</p>
+  <p class="join" hidden><a class="button" href="#playtest">Join the playtest</a></p>
   <div class="crowd" aria-hidden="true"><img src="img/panda_idle.png" alt=""><img src="img/cat_idle.png" alt=""><img src="img/bear_idle.png" alt=""><img src="img/penguin_idle.png" alt=""><img src="img/frog_idle.png" alt=""></div>
 </header>
 <main>
@@ -56,7 +57,35 @@
   <img class="shot" src="img/title.png" width="390" height="844" loading="lazy" alt="The title screen with Play, Endless and Shop buttons">
   <img class="shot" src="img/level.png" width="390" height="844" loading="lazy" alt="Level 26, with only three columns of pearls">
 </section>
+<section class="playtest" id="playtest">
+  <div class="closed">
+    <h2>Playtest</h2>
+    <p>The Android playtest isn't open yet. When it is, you'll be able to join right here.</p>
+  </div>
+  <div class="open" hidden>
+    <h2>Join the playtest</h2>
+    <p>You need an Android phone. Use the same Google account you use for the Play Store on it.</p>
+    <ol>
+      <li><h3>Join the tester group</h3><p>This is how Google knows you're allowed in.</p><a class="button" data-link="group">Open the group</a></li>
+      <li><h3>Become a tester</h3><p>Tap the "Become a tester" button on the next page.</p><a class="button" data-link="play">Open Google Play</a></li>
+      <li><h3>Install the game</h3><p>The same page then links to the download. If it doesn't work straight away, try again a bit later.</p></li>
+    </ol>
+  </div>
+</section>
 </main>
 <footer>A game by <a href="../">gnjake</a></footer>
+<script>
+// To open the playtest, fill in both links. To close it again, empty them.
+const playtest = {
+  group: "", // Google Group page, like https://groups.google.com/g/...
+  play: "",  // tester link from Play Console, like https://play.google.com/apps/testing/...
+};
+if (playtest.group && playtest.play) {
+  for (const a of document.querySelectorAll("[data-link]")) a.href = playtest[a.dataset.link];
+  document.querySelector(".playtest .closed").hidden = true;
+  document.querySelector(".playtest .open").hidden = false;
+  document.querySelector(".join").hidden = false;
+}
+</script>
 </body>
 </html>
