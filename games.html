@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games by gnjake</title>
-<meta name="description" content="Arda Anarchy and Boba Rush.">
+<meta name="description" content="Minecraft projects for Arda Anarchy, and the mobile game Boba Rush.">
 <meta name="theme-color" content="#050506">
 <meta property="og:title" content="Games by gnjake">
-<meta property="og:description" content="Arda Anarchy and Boba Rush.">
+<meta property="og:description" content="Minecraft projects for Arda Anarchy, and the mobile game Boba Rush.">
 <meta property="og:image" content="https://gnjake.com/assets/share.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;700;800&display=swap">
 <link rel="icon" href="assets/face.svg">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <header class="top">
@@ -26,18 +26,27 @@
 <div class="band thin"></div>
 <main class="page">
   <h1>Games</h1>
-  <article class="game">
-    <div>
-      <h2>Arda Anarchy</h2>
-      <p class="status">Minecraft server: ardaanarchy.net</p>
-      <p>A semi-anarchy server with Middle-earth PvP, custom items, events and bosses. I made the texture pack for it, with more than 100 textures so you can tell the custom items apart.</p>
-      <a class="go" href="https://modrinth.com/resourcepack/16x-arda-anarchy-texture-pack">Get the texture pack on Modrinth</a>
+  <section>
+    <h2>Minecraft</h2>
+    <div class="game">
+      <div>
+        <p>I make things for Arda Anarchy, a semi-anarchy server with Middle-earth PvP, custom items, events and bosses.</p>
+        <p class="status">Server address: ardaanarchy.net</p>
+        <h3>Texture pack</h3>
+        <p>More than 100 custom textures, so you can tell the server's custom items apart.</p>
+        <a class="go" href="https://modrinth.com/resourcepack/16x-arda-anarchy-texture-pack">Get it on Modrinth</a>
+        <h3>Arda Client</h3>
+        <p>A Fabric mod with handy tools for playing on Arda, like a quick menu, item prices and a dungeon tracker.</p>
+        <a class="go" href="https://github.com/GnJake/Arda-Client">See it on GitHub</a>
+      </div>
+      <img class="items" src="assets/arda-items.png" alt="Swords, bows, rings and other items from the texture pack" width="648" height="430">
     </div>
-    <img class="items" src="assets/arda-items.png" alt="Swords, bows, rings and other items from the texture pack" width="648" height="430">
-  </article>
-  <article class="game">
+  </section>
+  <section>
+    <h2>Mobile</h2>
+    <div class="game">
     <div>
-      <h2>Boba Rush</h2>
+      <h3>Boba Rush</h3>
       <p class="status">In development for Android</p>
       <p>A puzzle game about sorting colored pearls into boba orders. Tap a pearl to drop it in a cup, and keep your tray from filling up. There are 100 levels and an endless mode.</p>
       <a class="go" href="bobarush/">Go to the Boba Rush page</a>
@@ -46,7 +55,8 @@
       <img src="bobarush/img/title.png" alt="The Boba Rush title screen" width="390" height="844">
       <img src="bobarush/img/playing.png" alt="A level of Boba Rush, with a fox and a frog waiting for their orders" width="390" height="844">
     </div>
-  </article>
+    </div>
+  </section>
 </main>
 <footer>© 2026 gnjake</footer>
 </body>

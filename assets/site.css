@@ -67,11 +67,13 @@ a.go:hover, .feature:hover .go { text-decoration-color: var(--gold); }
 .page > h1 { font-size: clamp(3rem, 8vw, 6rem); margin-bottom: clamp(2rem, 5vw, 4rem); }
 
 .game { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
-.game h2 { font-size: clamp(2.25rem, 5vw, 3.75rem); }
+.page section > h2 { font-size: clamp(2.25rem, 5vw, 3.75rem); padding-bottom: 1rem; margin-bottom: 2rem; border-bottom: 4px solid var(--red); }
+.page section + section { margin-top: clamp(4rem, 9vw, 8rem); }
+.game h3 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; line-height: 1.15; text-shadow: .045em .045em #000; }
+.game * + h3 { margin-top: 2.6rem; }
 .game .status { color: var(--gold); font-weight: 700; margin: .6rem 0 1.4rem; }
 .game p { max-width: 44ch; }
-.game .go { margin-top: 1.8rem; }
-.game + .game { margin-top: clamp(4rem, 9vw, 8rem); }
+.game .go { margin-top: 1rem; }
 .items { width: 100%; height: auto; border: 5px solid #000; image-rendering: pixelated; }
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
 .shots img { width: 100%; height: auto; border: 5px solid #000; }
